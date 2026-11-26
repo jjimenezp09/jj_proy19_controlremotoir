@@ -43,4 +43,3 @@ basic.forever(function () {
         }
     }
 })
-    ```[cite: 5, 6]
